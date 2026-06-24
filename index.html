@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crack A Joke</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="joke-card" aria-labelledby="main-heading">
+        <div class="intro">
+          <p class="badge">AI-powered comedy, probably</p>
+          <h1 id="main-heading">Crack A Joke 😂</h1>
+          <p class="subtitle">
+            Type any topic or question and get one short joke back.
+          </p>
+        </div>
+
+        <form id="jokeForm" class="joke-form">
+          <label for="topicInput">Question or topic</label>
+          <textarea
+            id="topicInput"
+            name="topic"
+            rows="4"
+            placeholder="Example: Why is my coffee always cold?"
+          ></textarea>
+
+          <button id="jokeButton" type="submit">Make Joke</button>
+        </form>
+
+        <section class="result-box" aria-live="polite">
+          <p id="loadingText" class="loading-text hidden">Thinking of a joke... 😂</p>
+          <p id="jokeResult" class="joke-result">
+            Your joke will appear here, wearing tiny sunglasses.
+          </p>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

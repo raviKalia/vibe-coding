@@ -1,0 +1,6 @@
+# Keep the private API key out of version control.
+config.php
+
+# Common local files.
+.DS_Store
+Thumbs.db
